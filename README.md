@@ -56,6 +56,6 @@ Once the local server triggers (usually on `http://localhost:5173`), open your b
 
 ## 🤝 Project Members
 - **Pavitra R** - Core Developer
-
-## 📝 License
-This project is open-source and created for educational and demonstration purposes.
+- **Nandhini S** - Core Developer
+- **Shahanaaz F** - Core Developer
+- **Rohan V S** - Core Developer
